@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="433" viewBox="0 0 1120 433" role="img" aria-labelledby="title description">
+<title id="title">Barrel shifter</title>
+<desc id="description">Four multiplexers select a logical right shift by 1, 2, 4 and 8 bits. The select lines are D from bit zero to bit three. With D = 3 the first two stages shift and the last two pass through.</desc>
+<defs>
+<marker id="arrow-1856a4" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5L0 11Z" fill="#1856a4"/></marker>
+<marker id="arrow-007363" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5L0 11Z" fill="#007363"/></marker>
+<marker id="arrow-102c45" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5L0 11Z" fill="#102c45"/></marker>
+<marker id="arrow-9a4a0b" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5L0 11Z" fill="#9a4a0b"/></marker>
+<marker id="arrow-425e75" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5L0 11Z" fill="#425e75"/></marker>
+<marker id="arrow-647d95" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5L0 11Z" fill="#647d95"/></marker>
+</defs>
+<g font-family="Arial, Liberation Sans, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="0" y="0" width="1120" height="433" rx="0" fill="#ffffff" stroke="none" stroke-width="1.7"/>
+<text x="32" y="44" fill="#102c45" font-size="27" font-weight="700" text-anchor="start">Barrel shifter</text>
+<text x="1088" y="43" fill="#425e75" font-size="18" font-weight="400" text-anchor="end" font-family="Consolas, Liberation Mono, Courier New, monospace">Shift_Div.vhd  /  mux_v.vhd</text>
+<path d="M32 65L1088 65" stroke="#c1d0dd" stroke-width="1.5" fill="none"/>
+<text x="32" y="105" fill="#007363" font-size="16" font-weight="700" text-anchor="start" letter-spacing="1.35">D = 0011</text>
+<g id="stage-0">
+<path d="M33 228H121" stroke="#1856a4" stroke-width="2.7" fill="none"/>
+<circle cx="121" cy="228" r="4.25" fill="#1856a4" stroke="none" stroke-width="2"/>
+<path d="M121 228V152H149" stroke="#1856a4" stroke-width="2.7" fill="none" marker-end="url(#arrow-1856a4)"/>
+<rect x="149" y="131" width="74" height="42" rx="4" fill="#eaf3ff" stroke="#1856a4" stroke-width="1.7"/>
+<text x="186" y="158" fill="#1856a4" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">&gt;&gt; 1</text>
+<path d="M223 152H253" stroke="#1856a4" stroke-width="2.7" fill="none" marker-end="url(#arrow-1856a4)"/>
+<path d="M121 228H253" stroke="#647d95" stroke-width="1.8" fill="none" marker-end="url(#arrow-647d95)"/>
+<path d="M253 122L319 149V231L253 258Z" stroke="#102c45" stroke-width="2" fill="#ffffff"/>
+<text x="268" y="158" fill="#1856a4" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">1</text>
+<text x="268" y="234" fill="#647d95" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">0</text>
+<path d="M286 292V245" stroke="#007363" stroke-width="2.3" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="286" y="316" fill="#007363" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">D(0) = 1</text>
+<path d="M319 190H332V228" stroke="#1856a4" stroke-width="2.7" fill="none"/>
+</g>
+<g id="stage-1">
+<path d="M332 228H352" stroke="#1856a4" stroke-width="2.7" fill="none"/>
+<circle cx="352" cy="228" r="4.25" fill="#1856a4" stroke="none" stroke-width="2"/>
+<path d="M352 228V152H380" stroke="#1856a4" stroke-width="2.7" fill="none" marker-end="url(#arrow-1856a4)"/>
+<rect x="380" y="131" width="74" height="42" rx="4" fill="#eaf3ff" stroke="#1856a4" stroke-width="1.7"/>
+<text x="417" y="158" fill="#1856a4" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">&gt;&gt; 2</text>
+<path d="M454 152H484" stroke="#1856a4" stroke-width="2.7" fill="none" marker-end="url(#arrow-1856a4)"/>
+<path d="M352 228H484" stroke="#647d95" stroke-width="1.8" fill="none" marker-end="url(#arrow-647d95)"/>
+<path d="M484 122L550 149V231L484 258Z" stroke="#102c45" stroke-width="2" fill="#ffffff"/>
+<text x="499" y="158" fill="#1856a4" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">1</text>
+<text x="499" y="234" fill="#647d95" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">0</text>
+<path d="M517 292V245" stroke="#007363" stroke-width="2.3" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="517" y="316" fill="#007363" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">D(1) = 1</text>
+<path d="M550 190H563V228" stroke="#1856a4" stroke-width="2.7" fill="none"/>
+</g>
+<g id="stage-2">
+<path d="M563 228H583" stroke="#1856a4" stroke-width="2.7" fill="none"/>
+<circle cx="583" cy="228" r="4.25" fill="#1856a4" stroke="none" stroke-width="2"/>
+<path d="M583 228V152H611" stroke="#647d95" stroke-width="1.8" fill="none" marker-end="url(#arrow-647d95)"/>
+<rect x="611" y="131" width="74" height="42" rx="4" fill="#f4f7fa" stroke="#647d95" stroke-width="1.7"/>
+<text x="648" y="158" fill="#647d95" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">&gt;&gt; 4</text>
+<path d="M685 152H715" stroke="#647d95" stroke-width="1.8" fill="none" marker-end="url(#arrow-647d95)"/>
+<path d="M583 228H715" stroke="#1856a4" stroke-width="2.7" fill="none" marker-end="url(#arrow-1856a4)"/>
+<path d="M715 122L781 149V231L715 258Z" stroke="#102c45" stroke-width="2" fill="#ffffff"/>
+<text x="730" y="158" fill="#647d95" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">1</text>
+<text x="730" y="234" fill="#1856a4" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">0</text>
+<path d="M748 292V245" stroke="#007363" stroke-width="2.3" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="748" y="316" fill="#007363" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">D(2) = 0</text>
+<path d="M781 190H794V228" stroke="#1856a4" stroke-width="2.7" fill="none"/>
+</g>
+<g id="stage-3">
+<path d="M794 228H814" stroke="#1856a4" stroke-width="2.7" fill="none"/>
+<circle cx="814" cy="228" r="4.25" fill="#1856a4" stroke="none" stroke-width="2"/>
+<path d="M814 228V152H842" stroke="#647d95" stroke-width="1.8" fill="none" marker-end="url(#arrow-647d95)"/>
+<rect x="842" y="131" width="74" height="42" rx="4" fill="#f4f7fa" stroke="#647d95" stroke-width="1.7"/>
+<text x="879" y="158" fill="#647d95" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">&gt;&gt; 8</text>
+<path d="M916 152H946" stroke="#647d95" stroke-width="1.8" fill="none" marker-end="url(#arrow-647d95)"/>
+<path d="M814 228H946" stroke="#1856a4" stroke-width="2.7" fill="none" marker-end="url(#arrow-1856a4)"/>
+<path d="M946 122L1012 149V231L946 258Z" stroke="#102c45" stroke-width="2" fill="#ffffff"/>
+<text x="961" y="158" fill="#647d95" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">1</text>
+<text x="961" y="234" fill="#1856a4" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">0</text>
+<path d="M979 292V245" stroke="#007363" stroke-width="2.3" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="979" y="316" fill="#007363" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">D(3) = 0</text>
+<path d="M1012 190H1025V228H1090" stroke="#1856a4" stroke-width="2.7" fill="none" marker-end="url(#arrow-1856a4)"/>
+</g>
+<text x="32" y="212" fill="#1856a4" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">Multi</text>
+<text x="1088" y="203" fill="#1856a4" font-size="17" font-weight="700" text-anchor="end" font-family="Consolas, Liberation Mono, Courier New, monospace">SD</text>
+<path d="M32 342L1088 342" stroke="#c1d0dd" stroke-width="1.5" fill="none"/>
+<text x="32" y="380" fill="#425e75" font-size="15" font-weight="700" text-anchor="start" letter-spacing="1.35">16-BIT VALUES</text>
+<text x="240" y="385" fill="#1856a4" font-size="21" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">0xFE01</text>
+<path d="M293 378H379" stroke="#647d95" stroke-width="1.9" fill="none" marker-end="url(#arrow-647d95)"/>
+<text x="434" y="385" fill="#1856a4" font-size="21" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">0x7F00</text>
+<path d="M487 378H573" stroke="#647d95" stroke-width="1.9" fill="none" marker-end="url(#arrow-647d95)"/>
+<text x="628" y="385" fill="#1856a4" font-size="21" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">0x1FC0</text>
+<path d="M681 378H767" stroke="#647d95" stroke-width="1.9" fill="none" marker-end="url(#arrow-647d95)"/>
+<text x="822" y="385" fill="#1856a4" font-size="21" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">0x1FC0</text>
+<path d="M875 378H961" stroke="#647d95" stroke-width="1.9" fill="none" marker-end="url(#arrow-647d95)"/>
+<text x="1016" y="385" fill="#1856a4" font-size="21" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">0x1FC0</text>
+</g>
+</svg>

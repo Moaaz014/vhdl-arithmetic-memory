@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="584" viewBox="0 0 1120 584" role="img" aria-labelledby="title description">
+<title id="title">Timing of the fourth vector</title>
+<desc id="description">Values from a GHDL run of Top_Module_tb. Each column starts at a rising edge of the 50 MHz test clock. Vector 3 is loaded at 1450 ns. Its RAM write commits at 1510 ns, after which the controller advances.</desc>
+<defs>
+<marker id="arrow-1856a4" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5L0 11Z" fill="#1856a4"/></marker>
+<marker id="arrow-007363" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5L0 11Z" fill="#007363"/></marker>
+<marker id="arrow-102c45" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5L0 11Z" fill="#102c45"/></marker>
+<marker id="arrow-9a4a0b" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5L0 11Z" fill="#9a4a0b"/></marker>
+<marker id="arrow-425e75" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5L0 11Z" fill="#425e75"/></marker>
+<marker id="arrow-647d95" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5L0 11Z" fill="#647d95"/></marker>
+</defs>
+<g font-family="Arial, Liberation Sans, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="0" y="0" width="1120" height="584" rx="0" fill="#ffffff" stroke="none" stroke-width="1.7"/>
+<text x="32" y="44" fill="#102c45" font-size="27" font-weight="700" text-anchor="start">One vector in 17 clocks</text>
+<text x="1088" y="43" fill="#425e75" font-size="18" font-weight="400" text-anchor="end" font-family="Consolas, Liberation Mono, Courier New, monospace">Top_Module_tb.vhd  /  i = 3</text>
+<path d="M32 65L1088 65" stroke="#c1d0dd" stroke-width="1.5" fill="none"/>
+<g id="phases">
+<rect x="184" y="91" width="148" height="38" rx="2" fill="#eaf3ff" stroke="none" stroke-width="1.7"/>
+<text x="258" y="117" fill="#1856a4" font-size="18" font-weight="700" text-anchor="middle">Fetch A</text>
+<rect x="334" y="91" width="148" height="38" rx="2" fill="#eaf3ff" stroke="none" stroke-width="1.7"/>
+<text x="408" y="117" fill="#1856a4" font-size="18" font-weight="700" text-anchor="middle">Fetch B</text>
+<rect x="484" y="91" width="148" height="38" rx="2" fill="#eaf3ff" stroke="none" stroke-width="1.7"/>
+<text x="558" y="117" fill="#1856a4" font-size="18" font-weight="700" text-anchor="middle">Fetch C</text>
+<rect x="634" y="91" width="148" height="38" rx="2" fill="#eaf3ff" stroke="none" stroke-width="1.7"/>
+<text x="708" y="117" fill="#1856a4" font-size="18" font-weight="700" text-anchor="middle">Fetch D</text>
+<rect x="784" y="91" width="148" height="38" rx="2" fill="#e4f6f0" stroke="none" stroke-width="1.7"/>
+<text x="858" y="117" fill="#007363" font-size="18" font-weight="700" text-anchor="middle">Arithmetic</text>
+<rect x="934" y="91" width="98" height="38" rx="2" fill="#fff3df" stroke="none" stroke-width="1.7"/>
+<text x="983" y="117" fill="#9a4a0b" font-size="18" font-weight="700" text-anchor="middle">Store</text>
+<rect x="1034" y="91" width="48" height="38" rx="2" fill="#f4f7fa" stroke="none" stroke-width="1.7"/>
+<text x="1058" y="117" fill="#647d95" font-size="18" font-weight="700" text-anchor="middle">A′</text>
+<text x="32" y="157" fill="#425e75" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">cycle</text>
+<text x="208" y="157" fill="#102c45" font-size="17" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">1</text>
+<path d="M183 166L183 494" stroke="#dce4ed" stroke-width="1.2" fill="none"/>
+<text x="258" y="157" fill="#102c45" font-size="17" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">2</text>
+<path d="M233 166L233 494" stroke="#dce4ed" stroke-width="1.2" fill="none"/>
+<text x="308" y="157" fill="#102c45" font-size="17" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">3</text>
+<path d="M283 166L283 494" stroke="#dce4ed" stroke-width="1.2" fill="none"/>
+<text x="358" y="157" fill="#102c45" font-size="17" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">4</text>
+<path d="M333 166L333 494" stroke="#dce4ed" stroke-width="1.2" fill="none"/>
+<text x="408" y="157" fill="#102c45" font-size="17" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">5</text>
+<path d="M383 166L383 494" stroke="#dce4ed" stroke-width="1.2" fill="none"/>
+<text x="458" y="157" fill="#102c45" font-size="17" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">6</text>
+<path d="M433 166L433 494" stroke="#dce4ed" stroke-width="1.2" fill="none"/>
+<text x="508" y="157" fill="#102c45" font-size="17" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">7</text>
+<path d="M483 166L483 494" stroke="#dce4ed" stroke-width="1.2" fill="none"/>
+<text x="558" y="157" fill="#102c45" font-size="17" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">8</text>
+<path d="M533 166L533 494" stroke="#dce4ed" stroke-width="1.2" fill="none"/>
+<text x="608" y="157" fill="#102c45" font-size="17" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">9</text>
+<path d="M583 166L583 494" stroke="#dce4ed" stroke-width="1.2" fill="none"/>
+<text x="658" y="157" fill="#102c45" font-size="17" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">10</text>
+<path d="M633 166L633 494" stroke="#dce4ed" stroke-width="1.2" fill="none"/>
+<text x="708" y="157" fill="#102c45" font-size="17" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">11</text>
+<path d="M683 166L683 494" stroke="#dce4ed" stroke-width="1.2" fill="none"/>
+<text x="758" y="157" fill="#102c45" font-size="17" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">12</text>
+<path d="M733 166L733 494" stroke="#dce4ed" stroke-width="1.2" fill="none"/>
+<text x="808" y="157" fill="#102c45" font-size="17" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">13</text>
+<path d="M783 166L783 494" stroke="#dce4ed" stroke-width="1.2" fill="none"/>
+<text x="858" y="157" fill="#102c45" font-size="17" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">14</text>
+<path d="M833 166L833 494" stroke="#dce4ed" stroke-width="1.2" fill="none"/>
+<text x="908" y="157" fill="#102c45" font-size="17" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">15</text>
+<path d="M883 166L883 494" stroke="#dce4ed" stroke-width="1.2" fill="none"/>
+<text x="958" y="157" fill="#102c45" font-size="17" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">16</text>
+<path d="M933 166L933 494" stroke="#dce4ed" stroke-width="1.2" fill="none"/>
+<text x="1008" y="157" fill="#102c45" font-size="17" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">17</text>
+<path d="M983 166L983 494" stroke="#dce4ed" stroke-width="1.2" fill="none"/>
+<text x="1058" y="157" fill="#647d95" font-size="17" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">1</text>
+<path d="M1033 166L1033 494" stroke="#dce4ed" stroke-width="1.2" fill="none"/>
+<path d="M1083 166L1083 494" stroke="#dce4ed" stroke-width="1.2" fill="none"/>
+<path d="M983 166V496" stroke="#9a4a0b" stroke-width="2.3" fill="none" stroke-dasharray="4 5"/>
+</g>
+<g id="row-0">
+<text x="32" y="195" fill="#102c45" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">rom_addr_reg</text>
+<path d="M183 189l6 -15H227l6 15 -6 15H189Z" stroke="#1856a4" stroke-width="1.7" fill="#eaf3ff"/>
+<text x="208" y="195" fill="#102c45" font-size="17" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">386</text>
+<path d="M233 189l6 -15H377l6 15 -6 15H239Z" stroke="#1856a4" stroke-width="1.7" fill="#eaf3ff"/>
+<text x="308" y="195" fill="#102c45" font-size="17" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">3</text>
+<path d="M383 189l6 -15H527l6 15 -6 15H389Z" stroke="#1856a4" stroke-width="1.7" fill="#eaf3ff"/>
+<text x="458" y="195" fill="#102c45" font-size="17" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">131</text>
+<path d="M533 189l6 -15H677l6 15 -6 15H539Z" stroke="#1856a4" stroke-width="1.7" fill="#eaf3ff"/>
+<text x="608" y="195" fill="#102c45" font-size="17" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">259</text>
+<path d="M683 189l6 -15H1077l6 15 -6 15H689Z" stroke="#1856a4" stroke-width="1.7" fill="#eaf3ff"/>
+<text x="883" y="195" fill="#102c45" font-size="17" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">387</text>
+</g>
+<g id="row-1">
+<text x="32" y="243" fill="#102c45" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">load_arith</text>
+<path d="M183 249H783V225" stroke="#007363" stroke-width="2.6" fill="none"/>
+<path d="M783 225H833V249" stroke="#007363" stroke-width="2.6" fill="none"/>
+<path d="M833 249H1083" stroke="#007363" stroke-width="2.6" fill="none"/>
+</g>
+<g id="row-2">
+<text x="32" y="291" fill="#102c45" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">status</text>
+<path d="M183 285l6 -15H827l6 15 -6 15H189Z" stroke="#007363" stroke-width="1.7" fill="#e4f6f0"/>
+<text x="508" y="291" fill="#102c45" font-size="17" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">00</text>
+<path d="M833 285l6 -15H877l6 15 -6 15H839Z" stroke="#007363" stroke-width="1.7" fill="#e4f6f0"/>
+<text x="858" y="291" fill="#102c45" font-size="17" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">10</text>
+<path d="M883 285l6 -15H927l6 15 -6 15H889Z" stroke="#007363" stroke-width="1.7" fill="#e4f6f0"/>
+<text x="908" y="291" fill="#102c45" font-size="17" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">11</text>
+<path d="M933 285l6 -15H1077l6 15 -6 15H939Z" stroke="#007363" stroke-width="1.7" fill="#e4f6f0"/>
+<text x="1008" y="291" fill="#102c45" font-size="17" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">00</text>
+</g>
+<g id="row-3">
+<text x="32" y="339" fill="#102c45" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">ram_addr_o</text>
+<path d="M183 333l6 -15H1027l6 15 -6 15H189Z" stroke="#1856a4" stroke-width="1.7" fill="#eaf3ff"/>
+<text x="608" y="339" fill="#102c45" font-size="17" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">3</text>
+<path d="M1033 333l6 -15H1077l6 15 -6 15H1039Z" stroke="#1856a4" stroke-width="1.7" fill="#eaf3ff"/>
+<text x="1058" y="339" fill="#102c45" font-size="17" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">4</text>
+</g>
+<g id="row-4">
+<text x="32" y="387" fill="#102c45" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">ram_data_o</text>
+<path d="M183 381l6 -15H877l6 15 -6 15H189Z" stroke="#1856a4" stroke-width="1.7" fill="#eaf3ff"/>
+<text x="533" y="387" fill="#102c45" font-size="17" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">3F80</text>
+<path d="M883 381l6 -15H1077l6 15 -6 15H889Z" stroke="#1856a4" stroke-width="1.7" fill="#eaf3ff"/>
+<text x="983" y="387" fill="#102c45" font-size="17" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">20BF</text>
+</g>
+<g id="row-5">
+<text x="32" y="435" fill="#102c45" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">ram_we_o</text>
+<path d="M183 441H933V417" stroke="#007363" stroke-width="2.6" fill="none"/>
+<path d="M933 417H983V441" stroke="#007363" stroke-width="2.6" fill="none"/>
+<path d="M983 441H1083" stroke="#007363" stroke-width="2.6" fill="none"/>
+</g>
+<g id="row-6">
+<text x="32" y="483" fill="#102c45" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">ram_q_o</text>
+<path d="M183 477l6 -15H227l6 15 -6 15H189Z" stroke="#1856a4" stroke-width="1.7" fill="#eaf3ff"/>
+<text x="208" y="483" fill="#102c45" font-size="14" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">3F80</text>
+<path d="M233 477l6 -15H1027l6 15 -6 15H239Z" stroke="#1856a4" stroke-width="1.7" fill="#eaf3ff"/>
+<text x="633" y="483" fill="#102c45" font-size="17" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">0000</text>
+<path d="M1033 477l6 -15H1077l6 15 -6 15H1039Z" stroke="#1856a4" stroke-width="1.7" fill="#eaf3ff"/>
+<text x="1058" y="483" fill="#102c45" font-size="14" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">20BF</text>
+</g>
+<text x="32" y="522" fill="#425e75" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">time (ns)</text>
+<text x="183" y="522" fill="#425e75" font-size="16" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">1190</text>
+<text x="333" y="522" fill="#425e75" font-size="16" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">1250</text>
+<text x="483" y="522" fill="#425e75" font-size="16" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">1310</text>
+<text x="633" y="522" fill="#425e75" font-size="16" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">1370</text>
+<text x="783" y="522" fill="#425e75" font-size="16" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">1430</text>
+<text x="883" y="522" fill="#425e75" font-size="16" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">1470</text>
+<text x="983" y="522" fill="#9a4a0b" font-size="16" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">1510</text>
+<text x="1033" y="522" fill="#425e75" font-size="16" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">1530</text>
+<text x="32" y="564" fill="#425e75" font-size="18" font-weight="400" text-anchor="start">Rising edges every 20 ns. RAM data is hexadecimal. A′ begins the next vector.</text>
+<text x="1088" y="564" fill="#9a4a0b" font-size="18" font-weight="700" text-anchor="end">Write at 1510 ns</text>
+</g>
+</svg>

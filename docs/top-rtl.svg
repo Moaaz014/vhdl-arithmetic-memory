@@ -1,0 +1,351 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1860" height="1710" viewBox="0 0 1860 1710" role="img" aria-labelledby="title description">
+<title id="title">Top module · register transfers</title>
+<desc id="description">The single-port ROM drives four independent feedback muxes. Operand registers feed U_ARITH, which writes into U_RAM. The middle section shows how the address and index registers update. The FSM at the bottom generates register selects and write enables.</desc>
+<defs>
+<marker id="arrow-1856a4" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5L0 11Z" fill="#1856a4"/></marker>
+<marker id="arrow-007363" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5L0 11Z" fill="#007363"/></marker>
+<marker id="arrow-102c45" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5L0 11Z" fill="#102c45"/></marker>
+<marker id="arrow-9a4a0b" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5L0 11Z" fill="#9a4a0b"/></marker>
+<marker id="arrow-425e75" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5L0 11Z" fill="#425e75"/></marker>
+<marker id="arrow-647d95" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5L0 11Z" fill="#647d95"/></marker>
+</defs>
+<g font-family="Arial, Liberation Sans, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="0" y="0" width="1860" height="1710" rx="0" fill="#ffffff" stroke="none" stroke-width="1.7"/>
+<g id="sheet-heading">
+<text x="38" y="54" fill="#102c45" font-size="34" font-weight="700" text-anchor="start">Top module · register transfers</text>
+<text x="1822" y="53" fill="#425e75" font-size="21" font-weight="400" text-anchor="end" font-family="Consolas, Liberation Mono, Courier New, monospace">Top_Module.vhd</text>
+<path d="M38 79L1822 79" stroke="#c1d0dd" stroke-width="1.5" fill="none"/>
+</g>
+<text x="38" y="118" fill="#007363" font-size="19" font-weight="700" text-anchor="start" letter-spacing="1.35">DATAPATH</text>
+<path d="M167.2 112H1822" stroke="#c1d0dd" stroke-width="1.7" fill="none" stroke-dasharray="8 8"/>
+<g id="read-port">
+<rect x="45" y="168" width="205" height="314" rx="3" fill="#f4f7fa" stroke="#102c45" stroke-width="2.4"/>
+<text x="226" y="245" fill="#1856a4" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">q</text>
+<text x="147" y="287" fill="#102c45" font-size="24" font-weight="700" text-anchor="middle">U_ROM</text>
+<text x="147" y="323" fill="#425e75" font-size="22" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">512 × 8</text>
+<text x="147" y="351" fill="#425e75" font-size="18" font-weight="400" text-anchor="middle">Synchronous read</text>
+<text x="104" y="466" fill="#1856a4" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">addr</text>
+<path d="M184 482l11 -14 11 14" stroke="#425e75" stroke-width="2.4" fill="none"/>
+<path d="M195 482L195 505" stroke="#425e75" stroke-width="2.3" fill="none"/>
+<text x="195" y="527" fill="#425e75" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">clk</text>
+<path d="M250 239H307V755" stroke="#1856a4" stroke-width="3.1" fill="none"/>
+<path d="M270 248L280 230" stroke="#1856a4" stroke-width="2.4" fill="none"/>
+<text x="283" y="228" fill="#1856a4" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">8</text>
+<text x="290" y="200" fill="#1856a4" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">rom_q</text>
+<path d="M104 650V482" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<path d="M99 579L109 561" stroke="#1856a4" stroke-width="2.4" fill="none"/>
+<text x="112" y="559" fill="#1856a4" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">9</text>
+<text x="144" y="678" fill="#1856a4" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">rom_addr_reg</text>
+</g>
+<g id="top-operand-A">
+<path d="M436 158l60 25v54l-60 25Z" stroke="#1856a4" stroke-width="2.5" fill="#eaf3ff"/>
+<text x="452" y="188" fill="#1856a4" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">0</text>
+<text x="452" y="245" fill="#1856a4" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">1</text>
+<path d="M307 239H436" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<circle cx="307" cy="239" r="4.8" fill="#1856a4" stroke="none" stroke-width="2"/>
+<path d="M496 210H594" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<text x="545" y="196" fill="#1856a4" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">A_next</text>
+<rect x="594" y="184" width="131" height="82" rx="2" fill="#ffffff" stroke="#102c45" stroke-width="2.5"/>
+<text x="611" y="217" fill="#102c45" font-size="20" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">D</text>
+<text x="708" y="217" fill="#102c45" font-size="20" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">Q</text>
+<text x="664.5" y="248" fill="#102c45" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">A_reg</text>
+<path d="M594 230l14 11 -14 11" stroke="#102c45" stroke-width="2.5" fill="none"/>
+<path d="M571 241L594 241" stroke="#425e75" stroke-width="2.2" fill="none"/>
+<text x="564" y="247" fill="#425e75" font-size="17" font-weight="700" text-anchor="end" font-family="Consolas, Liberation Mono, Courier New, monospace">clk</text>
+<circle cx="659.5" cy="272" r="6" fill="#ffffff" stroke="#9a4a0b" stroke-width="2.4"/>
+<path d="M659.5 278L659.5 291" stroke="#9a4a0b" stroke-width="2.2" fill="none"/>
+<text x="668.5" y="294" fill="#9a4a0b" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">reset</text>
+<path d="M759 210V144H408V181H436" stroke="#1856a4" stroke-width="2.45" fill="none" marker-end="url(#arrow-1856a4)"/>
+<circle cx="759" cy="210" r="4.8" fill="#1856a4" stroke="none" stroke-width="2"/>
+<path d="M466 278V250" stroke="#007363" stroke-width="2.65" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="466" y="298" fill="#007363" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">read_A</text>
+<path d="M725 210H843" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<path d="M787 219L797 201" stroke="#1856a4" stroke-width="2.4" fill="none"/>
+<text x="800" y="199" fill="#1856a4" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">8</text>
+</g>
+<g id="top-operand-B">
+<path d="M436 330l60 25v54l-60 25Z" stroke="#1856a4" stroke-width="2.5" fill="#eaf3ff"/>
+<text x="452" y="360" fill="#1856a4" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">0</text>
+<text x="452" y="417" fill="#1856a4" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">1</text>
+<path d="M307 411H436" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<circle cx="307" cy="411" r="4.8" fill="#1856a4" stroke="none" stroke-width="2"/>
+<path d="M496 382H594" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<text x="545" y="368" fill="#1856a4" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">B_next</text>
+<rect x="594" y="356" width="131" height="82" rx="2" fill="#ffffff" stroke="#102c45" stroke-width="2.5"/>
+<text x="611" y="389" fill="#102c45" font-size="20" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">D</text>
+<text x="708" y="389" fill="#102c45" font-size="20" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">Q</text>
+<text x="664.5" y="420" fill="#102c45" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">B_reg</text>
+<path d="M594 402l14 11 -14 11" stroke="#102c45" stroke-width="2.5" fill="none"/>
+<path d="M571 413L594 413" stroke="#425e75" stroke-width="2.2" fill="none"/>
+<text x="564" y="419" fill="#425e75" font-size="17" font-weight="700" text-anchor="end" font-family="Consolas, Liberation Mono, Courier New, monospace">clk</text>
+<circle cx="659.5" cy="444" r="6" fill="#ffffff" stroke="#9a4a0b" stroke-width="2.4"/>
+<path d="M659.5 450L659.5 463" stroke="#9a4a0b" stroke-width="2.2" fill="none"/>
+<text x="668.5" y="466" fill="#9a4a0b" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">reset</text>
+<path d="M759 382V316H408V353H436" stroke="#1856a4" stroke-width="2.45" fill="none" marker-end="url(#arrow-1856a4)"/>
+<circle cx="759" cy="382" r="4.8" fill="#1856a4" stroke="none" stroke-width="2"/>
+<path d="M466 450V422" stroke="#007363" stroke-width="2.65" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="466" y="470" fill="#007363" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">read_B</text>
+<path d="M725 382H843" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<path d="M787 391L797 373" stroke="#1856a4" stroke-width="2.4" fill="none"/>
+<text x="800" y="371" fill="#1856a4" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">8</text>
+</g>
+<g id="top-operand-C">
+<path d="M436 502l60 25v54l-60 25Z" stroke="#1856a4" stroke-width="2.5" fill="#eaf3ff"/>
+<text x="452" y="532" fill="#1856a4" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">0</text>
+<text x="452" y="589" fill="#1856a4" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">1</text>
+<path d="M307 583H436" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<circle cx="307" cy="583" r="4.8" fill="#1856a4" stroke="none" stroke-width="2"/>
+<path d="M496 554H594" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<text x="545" y="540" fill="#1856a4" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">C_next</text>
+<rect x="594" y="528" width="131" height="82" rx="2" fill="#ffffff" stroke="#102c45" stroke-width="2.5"/>
+<text x="611" y="561" fill="#102c45" font-size="20" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">D</text>
+<text x="708" y="561" fill="#102c45" font-size="20" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">Q</text>
+<text x="664.5" y="592" fill="#102c45" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">C_reg</text>
+<path d="M594 574l14 11 -14 11" stroke="#102c45" stroke-width="2.5" fill="none"/>
+<path d="M571 585L594 585" stroke="#425e75" stroke-width="2.2" fill="none"/>
+<text x="564" y="591" fill="#425e75" font-size="17" font-weight="700" text-anchor="end" font-family="Consolas, Liberation Mono, Courier New, monospace">clk</text>
+<circle cx="659.5" cy="616" r="6" fill="#ffffff" stroke="#9a4a0b" stroke-width="2.4"/>
+<path d="M659.5 622L659.5 635" stroke="#9a4a0b" stroke-width="2.2" fill="none"/>
+<text x="668.5" y="638" fill="#9a4a0b" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">reset</text>
+<path d="M759 554V488H408V525H436" stroke="#1856a4" stroke-width="2.45" fill="none" marker-end="url(#arrow-1856a4)"/>
+<circle cx="759" cy="554" r="4.8" fill="#1856a4" stroke="none" stroke-width="2"/>
+<path d="M466 622V594" stroke="#007363" stroke-width="2.65" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="466" y="642" fill="#007363" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">read_C</text>
+<path d="M725 554H843" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<path d="M787 563L797 545" stroke="#1856a4" stroke-width="2.4" fill="none"/>
+<text x="800" y="543" fill="#1856a4" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">8</text>
+</g>
+<g id="top-operand-D">
+<path d="M436 674l60 25v54l-60 25Z" stroke="#1856a4" stroke-width="2.5" fill="#eaf3ff"/>
+<text x="452" y="704" fill="#1856a4" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">0</text>
+<text x="452" y="761" fill="#1856a4" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">1</text>
+<path d="M307 755H436" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<text x="369" y="741" fill="#1856a4" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">[3:0]</text>
+<path d="M496 726H594" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<text x="545" y="712" fill="#1856a4" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">D_next</text>
+<rect x="594" y="700" width="131" height="82" rx="2" fill="#ffffff" stroke="#102c45" stroke-width="2.5"/>
+<text x="611" y="733" fill="#102c45" font-size="20" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">D</text>
+<text x="708" y="733" fill="#102c45" font-size="20" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">Q</text>
+<text x="664.5" y="764" fill="#102c45" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">D_reg</text>
+<path d="M594 746l14 11 -14 11" stroke="#102c45" stroke-width="2.5" fill="none"/>
+<path d="M571 757L594 757" stroke="#425e75" stroke-width="2.2" fill="none"/>
+<text x="564" y="763" fill="#425e75" font-size="17" font-weight="700" text-anchor="end" font-family="Consolas, Liberation Mono, Courier New, monospace">clk</text>
+<circle cx="659.5" cy="788" r="6" fill="#ffffff" stroke="#9a4a0b" stroke-width="2.4"/>
+<path d="M659.5 794L659.5 807" stroke="#9a4a0b" stroke-width="2.2" fill="none"/>
+<text x="668.5" y="810" fill="#9a4a0b" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">reset</text>
+<path d="M759 726V660H408V697H436" stroke="#1856a4" stroke-width="2.45" fill="none" marker-end="url(#arrow-1856a4)"/>
+<circle cx="759" cy="726" r="4.8" fill="#1856a4" stroke="none" stroke-width="2"/>
+<path d="M466 794V766" stroke="#007363" stroke-width="2.65" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="466" y="814" fill="#007363" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">read_D</text>
+<path d="M725 726H843" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<path d="M787 735L797 717" stroke="#1856a4" stroke-width="2.4" fill="none"/>
+<text x="800" y="715" fill="#1856a4" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">4</text>
+</g>
+<g id="arithmetic-core">
+<rect x="843" y="153" width="245" height="622" rx="3" fill="#eaf3ff" stroke="#1856a4" stroke-width="2.4"/>
+<text x="863" y="217" fill="#1856a4" font-size="20" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">A</text>
+<text x="863" y="389" fill="#1856a4" font-size="20" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">B</text>
+<text x="863" y="561" fill="#1856a4" font-size="20" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">C</text>
+<text x="863" y="733" fill="#1856a4" font-size="20" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">D</text>
+<text x="1068" y="245" fill="#1856a4" font-size="20" font-weight="700" text-anchor="end" font-family="Consolas, Liberation Mono, Courier New, monospace">P</text>
+<text x="965" y="414" fill="#102c45" font-size="25" font-weight="700" text-anchor="middle">U_ARITH</text>
+<text x="965" y="452" fill="#1856a4" font-size="21" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">((A × B) &gt;&gt; D)</text>
+<text x="965" y="481" fill="#1856a4" font-size="21" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">+ C</text>
+<text x="1068" y="605" fill="#007363" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas, Liberation Mono, Courier New, monospace">status</text>
+<text x="899" y="753" fill="#007363" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">load</text>
+<path d="M882 830V775" stroke="#007363" stroke-width="2.65" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="869" y="823" fill="#007363" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas, Liberation Mono, Courier New, monospace">load_arith</text>
+<path d="M961 775l11 -14 11 14" stroke="#425e75" stroke-width="2.4" fill="none"/>
+<path d="M972 775L972 798" stroke="#425e75" stroke-width="2.3" fill="none"/>
+<text x="972" y="820" fill="#425e75" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">clk</text>
+<circle cx="1049" cy="781" r="6" fill="#ffffff" stroke="#9a4a0b" stroke-width="2.5"/>
+<path d="M1049 787L1049 799" stroke="#9a4a0b" stroke-width="2.3" fill="none"/>
+<text x="1049" y="820" fill="#9a4a0b" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">reset</text>
+<path d="M1088 599h81" stroke="#007363" stroke-width="2.6" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="1178" y="605" fill="#007363" font-size="19" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">status</text>
+<path d="M1123 608L1133 590" stroke="#007363" stroke-width="2.4" fill="none"/>
+<text x="1136" y="588" fill="#007363" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">2</text>
+</g>
+<g id="result-memory">
+<rect x="1350" y="173" width="227" height="542" rx="3" fill="#f4f7fa" stroke="#102c45" stroke-width="2.4"/>
+<path d="M1088 239H1350" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<text x="1142" y="221" fill="#1856a4" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">P_out</text>
+<path d="M1255 248L1265 230" stroke="#1856a4" stroke-width="2.4" fill="none"/>
+<text x="1268" y="228" fill="#1856a4" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">16</text>
+<path d="M1214 239V146H1654" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<circle cx="1214" cy="239" r="5" fill="#1856a4" stroke="none" stroke-width="2"/>
+<text x="1668" y="153" fill="#1856a4" font-size="21" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">ram_data_o</text>
+<text x="1369" y="245" fill="#1856a4" font-size="19" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">din</text>
+<text x="1464" y="319" fill="#102c45" font-size="25" font-weight="700" text-anchor="middle">U_RAM</text>
+<text x="1464" y="350" fill="#425e75" font-size="21" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">128 × 16</text>
+<text x="1554" y="396" fill="#1856a4" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas, Liberation Mono, Courier New, monospace">dout</text>
+<path d="M1577 390h77" stroke="#1856a4" stroke-width="2.6" fill="none" marker-end="url(#arrow-1856a4)"/>
+<text x="1663" y="396" fill="#1856a4" font-size="19" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">ram_q_o</text>
+<path d="M1595 399L1605 381" stroke="#1856a4" stroke-width="2.4" fill="none"/>
+<text x="1608" y="379" fill="#1856a4" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">16</text>
+<text x="1369" y="460" fill="#1856a4" font-size="19" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">addr</text>
+<text x="1369" y="555" fill="#007363" font-size="19" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">rw</text>
+<path d="M1161 454H1350" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<text x="1205" y="437" fill="#1856a4" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">idx_reg</text>
+<path d="M1279 463L1289 445" stroke="#1856a4" stroke-width="2.4" fill="none"/>
+<text x="1292" y="443" fill="#1856a4" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">7</text>
+<path d="M1307 454V788H1654" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<circle cx="1307" cy="454" r="4.8" fill="#1856a4" stroke="none" stroke-width="2"/>
+<text x="1668" y="794" fill="#1856a4" font-size="20" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">ram_addr_o</text>
+<path d="M1161 549H1295q12 -18 24 0H1350" stroke="#007363" stroke-width="2.65" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="1205" y="534" fill="#007363" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">ram_we</text>
+<path d="M1280 549V834H1654" stroke="#007363" stroke-width="2.65" fill="none" marker-end="url(#arrow-007363)"/>
+<circle cx="1280" cy="549" r="4.8" fill="#007363" stroke="none" stroke-width="2"/>
+<text x="1668" y="840" fill="#007363" font-size="20" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">ram_we_o</text>
+<path d="M1453 715l11 -14 11 14" stroke="#425e75" stroke-width="2.4" fill="none"/>
+<path d="M1464 715L1464 738" stroke="#425e75" stroke-width="2.3" fill="none"/>
+<text x="1464" y="760" fill="#425e75" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">clk</text>
+</g>
+<text x="38" y="886" fill="#007363" font-size="19" font-weight="700" text-anchor="start" letter-spacing="1.35">ADDRESS AND INDEX</text>
+<path d="M290.05 880H1822" stroke="#c1d0dd" stroke-width="1.7" fill="none" stroke-dasharray="8 8"/>
+<g id="rom-address">
+<rect x="54" y="1001" width="202" height="110" rx="3" fill="#eaf3ff" stroke="#1856a4" stroke-width="2.2"/>
+<text x="155" y="1051" fill="#102c45" font-size="22" font-weight="700" text-anchor="middle">ROM address</text>
+<text x="155" y="1080" fill="#1856a4" font-size="19" font-weight="500" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">bank × 128 + i</text>
+<text x="95" y="938" fill="#007363" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">bank</text>
+<path d="M95 949V1001" stroke="#007363" stroke-width="2.65" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="218" y="938" fill="#1856a4" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">idx_reg</text>
+<path d="M218 949V1001" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<path d="M256 1056H356" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<path d="M279 1065L289 1047" stroke="#1856a4" stroke-width="2.4" fill="none"/>
+<text x="292" y="1045" fill="#1856a4" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">9</text>
+<path d="M356 975l60 25v54l-60 25Z" stroke="#1856a4" stroke-width="2.5" fill="#eaf3ff"/>
+<text x="372" y="1005" fill="#1856a4" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">0</text>
+<text x="372" y="1062" fill="#1856a4" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">1</text>
+<path d="M386 1095V1067" stroke="#007363" stroke-width="2.65" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="386" y="1115" fill="#007363" font-size="18" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">set_addr</text>
+<path d="M416 1027H618" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<text x="517" y="1011" fill="#1856a4" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">rom_addr_next</text>
+<rect x="618" y="1001" width="190" height="82" rx="2" fill="#ffffff" stroke="#102c45" stroke-width="2.5"/>
+<text x="635" y="1034" fill="#102c45" font-size="20" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">D</text>
+<text x="791" y="1034" fill="#102c45" font-size="20" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">Q</text>
+<text x="718" y="1065" fill="#102c45" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">rom_addr_reg</text>
+<path d="M618 1047l14 11 -14 11" stroke="#102c45" stroke-width="2.5" fill="none"/>
+<path d="M595 1058L618 1058" stroke="#425e75" stroke-width="2.2" fill="none"/>
+<text x="588" y="1064" fill="#425e75" font-size="17" font-weight="700" text-anchor="end" font-family="Consolas, Liberation Mono, Courier New, monospace">clk</text>
+<circle cx="713" cy="1089" r="6" fill="#ffffff" stroke="#9a4a0b" stroke-width="2.4"/>
+<path d="M713 1095L713 1108" stroke="#9a4a0b" stroke-width="2.2" fill="none"/>
+<text x="722" y="1111" fill="#9a4a0b" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">reset</text>
+<path d="M838 1027V940H328V998H356" stroke="#1856a4" stroke-width="2.45" fill="none" marker-end="url(#arrow-1856a4)"/>
+<circle cx="838" cy="1027" r="4.8" fill="#1856a4" stroke="none" stroke-width="2"/>
+<path d="M808 1027H882" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<text x="857" y="1063" fill="#1856a4" font-size="17" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">to ROM</text>
+</g>
+<g id="index-register">
+<path d="M1123 953l73 36v83l-73 36Z" stroke="#1856a4" stroke-width="2" fill="#eaf3ff"/>
+<text x="1152" y="991" fill="#1856a4" font-size="17" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">hold</text>
+<text x="1152" y="1037" fill="#1856a4" font-size="17" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">inc</text>
+<text x="1152" y="1083" fill="#1856a4" font-size="17" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">zero</text>
+<path d="M1160 1132V1090" stroke="#007363" stroke-width="2.65" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="1160" y="1154" fill="#007363" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">idx_sel</text>
+<path d="M1196 1031H1333" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<text x="1264" y="1014" fill="#1856a4" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">idx_next</text>
+<rect x="1333" y="1005" width="146" height="82" rx="2" fill="#ffffff" stroke="#102c45" stroke-width="2.5"/>
+<text x="1350" y="1038" fill="#102c45" font-size="20" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">D</text>
+<text x="1462" y="1038" fill="#102c45" font-size="20" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">Q</text>
+<text x="1411" y="1069" fill="#102c45" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">idx_reg</text>
+<path d="M1333 1051l14 11 -14 11" stroke="#102c45" stroke-width="2.5" fill="none"/>
+<path d="M1310 1062L1333 1062" stroke="#425e75" stroke-width="2.2" fill="none"/>
+<text x="1303" y="1068" fill="#425e75" font-size="17" font-weight="700" text-anchor="end" font-family="Consolas, Liberation Mono, Courier New, monospace">clk</text>
+<circle cx="1406" cy="1093" r="6" fill="#ffffff" stroke="#9a4a0b" stroke-width="2.4"/>
+<path d="M1406 1099L1406 1112" stroke="#9a4a0b" stroke-width="2.2" fill="none"/>
+<text x="1415" y="1115" fill="#9a4a0b" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">reset</text>
+<path d="M1479 1031H1577" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<circle cx="1530" cy="1031" r="4.8" fill="#1856a4" stroke="none" stroke-width="2"/>
+<path d="M1530 1031V914H963V984H1123" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<circle cx="963" cy="984" r="4.5" fill="#1856a4" stroke="none" stroke-width="2"/>
+<path d="M963 984V1030H1001" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<circle cx="1028" cy="1030" r="27" fill="#eaf3ff" stroke="#1856a4" stroke-width="2.2"/>
+<text x="1028" y="1037" fill="#1856a4" font-size="20" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">+1</text>
+<path d="M1055 1030H1123" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<text x="1044" y="1083" fill="#1856a4" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">0</text>
+<path d="M1065 1076H1123" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<text x="1543" y="957" fill="#1856a4" font-size="19" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">idx_reg</text>
+<rect x="1577" y="994" width="133" height="74" rx="3" fill="#e4f6f0" stroke="#007363" stroke-width="2.2"/>
+<text x="1643" y="1038" fill="#007363" font-size="22" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">= 127</text>
+<path d="M1710 1031h44" stroke="#007363" stroke-width="2.6" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="1763" y="1037" fill="#007363" font-size="19" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">last</text>
+</g>
+<text x="38" y="1205" fill="#007363" font-size="19" font-weight="700" text-anchor="start" letter-spacing="1.35">CONTROL PATH</text>
+<path d="M221.8 1199H1822" stroke="#c1d0dd" stroke-width="1.7" fill="none" stroke-dasharray="8 8"/>
+<g id="next-state">
+<rect x="240" y="1322" width="208" height="149" rx="3" fill="#e4f6f0" stroke="#007363" stroke-width="2.2"/>
+<text x="344" y="1391.5" fill="#102c45" font-size="22" font-weight="700" text-anchor="middle">Next state</text>
+<text x="344" y="1420.5" fill="#007363" font-size="19" font-weight="500" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">ctrl_comb</text>
+<path d="M174 1350H240" stroke="#007363" stroke-width="2.6" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="165" y="1356" fill="#007363" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas, Liberation Mono, Courier New, monospace">start</text>
+<path d="M174 1396H240" stroke="#007363" stroke-width="2.6" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="165" y="1402" fill="#007363" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas, Liberation Mono, Courier New, monospace">status</text>
+<path d="M174 1440H240" stroke="#007363" stroke-width="2.6" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="165" y="1446" fill="#007363" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas, Liberation Mono, Courier New, monospace">last</text>
+<path d="M448 1396H616" stroke="#007363" stroke-width="2.65" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="530" y="1377" fill="#007363" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">state_next</text>
+<rect x="616" y="1370" width="168" height="82" rx="2" fill="#ffffff" stroke="#007363" stroke-width="2.5"/>
+<text x="633" y="1403" fill="#007363" font-size="20" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">D</text>
+<text x="767" y="1403" fill="#007363" font-size="20" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">Q</text>
+<text x="705" y="1434" fill="#007363" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">state_reg</text>
+<path d="M616 1416l14 11 -14 11" stroke="#007363" stroke-width="2.5" fill="none"/>
+<path d="M593 1427L616 1427" stroke="#425e75" stroke-width="2.2" fill="none"/>
+<text x="586" y="1433" fill="#425e75" font-size="17" font-weight="700" text-anchor="end" font-family="Consolas, Liberation Mono, Courier New, monospace">clk</text>
+<circle cx="700" cy="1458" r="6" fill="#ffffff" stroke="#9a4a0b" stroke-width="2.4"/>
+<path d="M700 1464L700 1477" stroke="#9a4a0b" stroke-width="2.2" fill="none"/>
+<text x="709" y="1480" fill="#9a4a0b" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">reset</text>
+<path d="M784 1396H842V1252H345V1322" stroke="#007363" stroke-width="2.65" fill="none" marker-end="url(#arrow-007363)"/>
+<circle cx="842" cy="1396" r="4.8" fill="#007363" stroke="none" stroke-width="2"/>
+<text x="621" y="1242" fill="#007363" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">state_reg</text>
+<text x="700" y="1533" fill="#9a4a0b" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">reset → ST_IDLE</text>
+</g>
+<g id="output-decode">
+<rect x="890" y="1280" width="221" height="269" rx="3" fill="#e4f6f0" stroke="#007363" stroke-width="2.2"/>
+<path d="M842 1396H890" stroke="#007363" stroke-width="2.65" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="1000" y="1390" fill="#102c45" font-size="23" font-weight="700" text-anchor="middle">Control decode</text>
+<text x="1000" y="1420" fill="#007363" font-size="19" font-weight="400" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">ctrl_comb</text>
+<path d="M945 1238V1280" stroke="#007363" stroke-width="2.65" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="966" y="1245" fill="#007363" font-size="18" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">start</text>
+<path d="M842 1490H890" stroke="#007363" stroke-width="2.65" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="830" y="1496" fill="#007363" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas, Liberation Mono, Courier New, monospace">last</text>
+<path d="M1111 1310h53" stroke="#007363" stroke-width="2.6" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="1173" y="1316" fill="#007363" font-size="19" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">bank, set_addr</text>
+<path d="M1111 1354h53" stroke="#007363" stroke-width="2.6" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="1173" y="1360" fill="#007363" font-size="19" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">read_A … read_D</text>
+<path d="M1111 1398h53" stroke="#007363" stroke-width="2.6" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="1173" y="1404" fill="#007363" font-size="19" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">load_arith</text>
+<path d="M1111 1442h53" stroke="#007363" stroke-width="2.6" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="1173" y="1448" fill="#007363" font-size="19" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">ram_we</text>
+<path d="M1111 1486h53" stroke="#007363" stroke-width="2.6" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="1173" y="1492" fill="#007363" font-size="19" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">idx_sel</text>
+<path d="M1111 1525H1416V1397H1520" stroke="#007363" stroke-width="2.65" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="1455" y="1378" fill="#007363" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">done_next</text>
+<rect x="1520" y="1371" width="165" height="82" rx="2" fill="#ffffff" stroke="#007363" stroke-width="2.5"/>
+<text x="1537" y="1404" fill="#007363" font-size="20" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">D</text>
+<text x="1668" y="1404" fill="#007363" font-size="20" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">Q</text>
+<text x="1607.5" y="1435" fill="#007363" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">done_reg</text>
+<path d="M1520 1417l14 11 -14 11" stroke="#007363" stroke-width="2.5" fill="none"/>
+<path d="M1497 1428L1520 1428" stroke="#425e75" stroke-width="2.2" fill="none"/>
+<text x="1490" y="1434" fill="#425e75" font-size="17" font-weight="700" text-anchor="end" font-family="Consolas, Liberation Mono, Courier New, monospace">clk</text>
+<circle cx="1602.5" cy="1459" r="6" fill="#ffffff" stroke="#9a4a0b" stroke-width="2.4"/>
+<path d="M1602.5 1465L1602.5 1478" stroke="#9a4a0b" stroke-width="2.2" fill="none"/>
+<text x="1611.5" y="1481" fill="#9a4a0b" font-size="17" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">reset</text>
+<path d="M1685 1397h72" stroke="#007363" stroke-width="2.6" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="1766" y="1403" fill="#007363" font-size="19" font-weight="700" text-anchor="start" font-family="Consolas, Liberation Mono, Courier New, monospace">done</text>
+<circle cx="1722" cy="1397" r="4.8" fill="#007363" stroke="none" stroke-width="2"/>
+<path d="M1722 1397V1599H998V1549" stroke="#007363" stroke-width="2.65" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="1345" y="1582" fill="#007363" font-size="19" font-weight="700" text-anchor="middle" font-family="Consolas, Liberation Mono, Courier New, monospace">done_reg</text>
+</g>
+<path d="M38 1640L1822 1640" stroke="#c1d0dd" stroke-width="1.5" fill="none"/>
+<path d="M40 1671H85" stroke="#1856a4" stroke-width="3" fill="none" marker-end="url(#arrow-1856a4)"/>
+<text x="95" y="1677" fill="#102c45" font-size="19" font-weight="500" text-anchor="start">Data</text>
+<path d="M192 1671H237" stroke="#007363" stroke-width="2.65" fill="none" marker-end="url(#arrow-007363)"/>
+<text x="247" y="1677" fill="#102c45" font-size="19" font-weight="500" text-anchor="start">Control</text>
+<path d="M376 1660l15 11 -15 11Z" stroke="#425e75" stroke-width="2.3" fill="none"/>
+<text x="404" y="1677" fill="#102c45" font-size="19" font-weight="500" text-anchor="start">Rising-edge clock</text>
+<circle cx="619" cy="1671" r="6" fill="#ffffff" stroke="#9a4a0b" stroke-width="2.5"/>
+<text x="636" y="1677" fill="#102c45" font-size="19" font-weight="500" text-anchor="start">Asynchronous active-low reset</text>
+<text x="1822" y="1677" fill="#425e75" font-size="19" font-weight="400" text-anchor="end">Matching net labels indicate a connection.</text>
+</g>
+</svg>
